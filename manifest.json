@@ -1,0 +1,10 @@
+{
+  "id": "obsidian-openclaw-assistant",
+  "name": "OpenClaw Assistant",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Send selected note text to an OpenClaw-compatible endpoint for summarization, task extraction, and rewrites.",
+  "author": "James Tsetsekas",
+  "authorUrl": "https://github.com/JamesTsetsekas",
+  "isDesktopOnly": false
+}
